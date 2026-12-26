@@ -1,0 +1,15 @@
+# THE LINE
+
+1916~1917년 서부 전선의 참호전 게임입니다. 브라우저에서 바로 합니다: https://yongho9064.github.io/the-line-play/
+
+- 컴퓨터의 Chrome 또는 Edge에서, 키보드와 마우스로 합니다.
+- **친구와 함께** → **방 만들기**를 누르고 방 번호를 친구에게 알려 주면 둘이서 할 수 있습니다.
+
+이 저장소에는 완성된 게임 파일만 있습니다.
+
+## 쓴 것
+
+- [three.js](https://threejs.org) (MIT, `licenses/three.txt`)
+- WebXR 표준 손 모형 (MIT, `licenses/hand-model.txt`)
+- 비명 소리: freesound.org의 CC0 녹음
+- 친구를 찾을 때 [PeerJS](https://peerjs.com)의 공개 안내 서버와 공개 STUN 서버에 들릅니다.
