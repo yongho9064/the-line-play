@@ -1,0 +1,89 @@
+The sounds of guns, shells, boots, water, engines, fire and rain in this game
+are built from recordings that their makers have given to the public domain
+under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) on
+freesound.org. No credit is required; it is given here with thanks. Those by
+craigsmith are copies of Hollywood sound effects of the 1930s to 1960s that
+USC Cinema had transferred to tape and craigsmith has digitised.
+
+Changed: cut, pitched, filtered, layered and packed into shots.webm,
+ground.webm and distance.webm (tools/sounds).
+
+Gunfire
+  Rifle Shooting, by qubodup
+    https://freesound.org/people/qubodup/sounds/238916/
+  G35-08-Rifle Shots in Distance.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/438572/
+  G35-16-Old Time Rifle.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/438581/
+  S19-01 Rifle shots with good reverb.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/675667/
+  S18-23 Rifle shots with reverb.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/675669/
+  S25-08 Rifle being fired & cocked.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/675675/
+
+Explosions
+  Rifle Gun Shot AK47. close recording in a shooting range., by felix.blume
+    https://freesound.org/people/felix.blume/sounds/136399/
+  Gravel Impacts and Falls.wav, by lolamadeus
+    https://freesound.org/people/lolamadeus/sounds/179341/
+  Cannon Shot, by qubodup
+    https://freesound.org/people/qubodup/sounds/187767/
+  Dynamite explosion in the mountain, by felix.blume
+    https://freesound.org/people/felix.blume/sounds/251401/
+  G33-21-Medium Explosion with Debris.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/438527/
+  G33-22-Falling Debris and Explosion.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/438528/
+  G33-32-Distant Bomb Explosion.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/438538/
+  R28-38-Eleven Large Explosions.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/483286/
+  R30-06-Big Crisp Explosions.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/483294/
+  Foley_Stones_Falls_Debris_Stereo_DR05.wav, by Nox_Sound
+    https://freesound.org/people/Nox_Sound/sounds/550342/
+  S20-12 Distant cannon fire.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/675613/
+
+Boots, water, earth, bolts
+  Footsteps-Mud&Grass, by jonccox
+    https://freesound.org/people/jonccox/sounds/231317/
+  footsteps in a water puddle, by launemax
+    https://freesound.org/people/launemax/sounds/249911/
+  UnderWater.wav, by Sclolex
+    https://freesound.org/people/Sclolex/sounds/261002/
+  Wading in Shallow Water.wav, by ryansitz
+    https://freesound.org/people/ryansitz/sounds/342932/
+  Underwater [Loop] AMB.wav, by DCSFX
+    https://freesound.org/people/DCSFX/sounds/366159/
+  footsteps boots wood planks.wav, by alec_mackay
+    https://freesound.org/people/alec_mackay/sounds/463668/
+  Bolt Action Rifle Reload, by AugustSandberg
+    https://freesound.org/people/AugustSandberg/sounds/508747/
+  Hiking Boot Footsteps on Wooden Planks, by Fission9
+    https://freesound.org/people/Fission9/sounds/521589/
+  Footsteps_Mountain_Boots_Mud_Mono.wav, by Nox_Sound
+    https://freesound.org/people/Nox_Sound/sounds/548384/
+
+Engines, fire, rain, passing bullets
+  Bullet Fly Bys, by haydensayshi123
+    https://freesound.org/people/haydensayshi123/sounds/138680/
+  Flames 1, by shastrocks
+    https://freesound.org/people/shastrocks/sounds/182120/
+  Driving Tank Engine.flac, by qubodup
+    https://freesound.org/people/qubodup/sounds/187676/
+  workers with flamethrower, by Yuval
+    https://freesound.org/people/Yuval/sounds/194794/
+  Rain (Field Recording), by Opticreep
+    https://freesound.org/people/Opticreep/sounds/320520/
+  t26_moving_01.wav, by greatmganga
+    https://freesound.org/people/greatmganga/sounds/329800/
+  fire roar and crackle.flac, by laptaper
+    https://freesound.org/people/laptaper/sounds/386560/
+  G02-15-Nieuport Biplane Fly By.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/437739/
+  G02-17-Nieuport Biplane Fly By.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/437741/
+  Raindrops hitting the ground, by olsonbock623
+    https://freesound.org/people/olsonbock623/sounds/442295/

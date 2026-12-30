@@ -12,5 +12,5 @@
 - [three.js](https://threejs.org) (MIT, `licenses/three.txt`)
 - WebXR 표준 손 모형 (MIT, `licenses/hand-model.txt`)
 - 병사의 몸과 얼굴: [MakeHuman](http://www.makehumancommunity.org) (CC0), 나무 · 쇠 · 천의 겉면: [Poly Haven](https://polyhaven.com)의 사진 (CC0). 쓴 것의 이름은 `licenses/models-and-photos.txt`
-- 비명 소리: freesound.org의 CC0 녹음
+- 총 · 폭음 · 발소리 · 물 · 기관 · 비의 소리와 비명: [freesound.org](https://freesound.org)의 CC0 녹음. 쓴 것의 이름과 주소는 `licenses/recordings.txt`
 - 친구를 찾을 때 [PeerJS](https://peerjs.com)의 공개 안내 서버와 공개 STUN 서버에 들릅니다.
