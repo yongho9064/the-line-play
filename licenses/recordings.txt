@@ -46,6 +46,12 @@ Explosions
   S20-12 Distant cannon fire.wav, by craigsmith
     https://freesound.org/people/craigsmith/sounds/675613/
 
+Shells in flight
+  R30-12-Large Gun Shells Fly By and Explode.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/483296/
+  R18-04-Artillery Shells Fly Overhead.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/486035/
+
 Boots, water, earth, bolts
   Footsteps-Mud&Grass, by jonccox
     https://freesound.org/people/jonccox/sounds/231317/
