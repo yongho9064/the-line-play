@@ -9,7 +9,9 @@ Copyright holders at the point of the release:
   Copyright (C) 2020 Joel Palmius
   Copyright (C) 2020 Jonas Hauquier
 Used: base mesh hm08 and its targets, skins young_caucasian_male,
-young_caucasian_male2 and middleage_caucasian_male, eyebrows, eyes, shoes01.
+young_caucasian_male2 and middleage_caucasian_male, eyebrows, eyes, shoes01,
+and the facial expression targets (expression/units/caucasian) as released
+under CC0 in https://github.com/makehumancommunity/mpfb2.
 Changed: reshaped, cut, simplified, repainted and baked into new sheets.
 
 Poly Haven (https://polyhaven.com), CC0.
@@ -18,7 +20,7 @@ green_metal_rust, hessian_380, metal_plate_02, poly_wool_herringbone,
 rough_linen, rough_wood, rust_coarse_01, rusty_metal_04, rusty_metal_sheet;
 ground: sparse_grass, brown_mud_02, brown_mud_03, brown_mud_dry;
 walls, roofs and bark: castle_brick_02_red, worn_plaster_wall,
-medieval_blocks_05, red_slate_roof_tiles_01, rubble, bark_willow_02;
+medieval_blocks_05, red_slate_roof_tiles_01, bark_willow_02;
 grass (models): grass_medium_01, grass_medium_02.
 Made by Amal Kumar, Charlotte Baglioni, Dimitrios Savva, Rico Cilliers, Rob
 Tuytel and the other artists of Poly Haven.
