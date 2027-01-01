@@ -1,13 +1,14 @@
 The sounds of guns, shells, boots, water, engines, fire and rain in this game
 are built from recordings that their makers have given to the public domain
 under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) on
-freesound.org and archive.org. No credit is required; it is given here with thanks. Those by
+freesound.org and archive.org, or with another public-domain mark that is named
+below. No credit is required; it is given here with thanks. Those by
 craigsmith are copies of Hollywood sound effects of the 1930s to 1960s that
 USC Cinema had transferred to tape and craigsmith has digitised; those from
 archive.org are of the same collections.
 
 Changed: cut, pitched, filtered, layered and packed into shots.webm,
-ground.webm, distance.webm and moans.webm (tools/sounds).
+ground.webm, distance.webm, flies.webm, moans.webm and voices.webm (tools/sounds).
 
 Gunfire
   Rifle Shooting, by qubodup
@@ -64,6 +65,44 @@ Dying men: moans, gasps, choking
     R26-08-Man Grunts and Strains.wav
   From SSE Library: VOICES, https://archive.org/details/SSE_Library_VOICES
     VOXMale_Wheezing of dying man who's been shot_CS_USC.wav
+
+Men who fight, strain, are hit and scream (voices.webm)
+  From Red Library: Voices Men 1, https://archive.org/details/Red_Library_Voices_Men_1
+    R15-31-Man Growling and Grunting.wav
+    R15-34-Man Straining.wav
+    R15-49-Man Hyperventilating and Screaming.wav
+    R21-09-Man Screams.wav
+    R21-11-Man Screams.wav
+    R21-12-Two Men Fight Grunts.wav
+  From Red Library: Voices Men 2, https://archive.org/details/Red_Library_Voices_Men_2
+    R19-16-Male Grunts.wav
+    R27-23-Man Grunts and Strains.wav
+    R28-33-Man Long and Short Yells.wav
+    R28-48-Scream Sweeteners.wav
+  From Red Library: Fights, https://archive.org/details/Red_Library_Fights
+    R15-27-Men Grunting.wav
+    R15-29-Man Grunting in Pain.wav
+    R16-09-Men Grunting and Shrieking.wav
+  From Red Library: Crowds Outdoor, https://archive.org/details/Red_Library_Crowds_Outdoor
+    R21-07-Men Yelling While Fighting.wav
+  From SSE Library: VOICES, https://archive.org/details/SSE_Library_VOICES
+    VOXEfrt_Man Grunts_CS_USC.wav
+    VOXScrm_Male scream_CS_USC.wav
+
+Men who talk, warn, curse and plead (voices.webm): short phrases from LibriVox
+readings, which their readers have given to the public domain
+  Germinal, by Émile Zola
+    https://archive.org/details/germinal_fr_1411_librivox
+  Les Misérables, tome 5, by Victor Hugo
+    https://archive.org/details/lesmiserables_t5_glb_librivox
+  Michel Strogoff, by Jules Verne, read by Thomas Bouissaguet
+    https://archive.org/details/michelstrogoff_2606_librivox
+  Die Räuber, by Friedrich Schiller
+    https://archive.org/details/raeuber_1008_librivox
+  Wallenstein, by Friedrich Schiller
+    https://archive.org/details/wallenstein_1008_librivox
+  Der gemütskranke Husar, by Roda Roda
+    https://archive.org/details/dergemuthskrankehusar_2407_librivox
 
 Bullets passing, glancing off, hitting water and steel
   From SSE Library: GUNS, https://archive.org/details/SSE_Library_GUNS
@@ -122,3 +161,8 @@ Engines, fire, rain
     https://freesound.org/people/craigsmith/sounds/437741/
   Raindrops hitting the ground, by olsonbock623
     https://freesound.org/people/olsonbock623/sounds/442295/
+
+Flies
+  Nida, Lithuania, at the dead fish, by alas23 (radio aporee ::: maps),
+  Public Domain Mark 1.0
+    https://archive.org/details/aporee_40237_45951
