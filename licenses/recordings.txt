@@ -7,7 +7,7 @@ USC Cinema had transferred to tape and craigsmith has digitised; those from
 archive.org are of the same collections.
 
 Changed: cut, pitched, filtered, layered and packed into shots.webm,
-ground.webm and distance.webm (tools/sounds).
+ground.webm, distance.webm and moans.webm (tools/sounds).
 
 Gunfire
   Rifle Shooting, by qubodup
@@ -50,6 +50,20 @@ Explosions
     https://archive.org/details/Red_Library_Explosions
   R30-04-Large Guns Fire Shells Explode.wav (Red Library: Guns Artillery)
     https://archive.org/details/Red_Library_Guns_Artillery
+
+Dying men: moans, gasps, choking
+  From Red Library: Voices Men 1, https://archive.org/details/Red_Library_Voices_Men_1
+    R15-30-Man Breathing Heavily.wav
+    R15-33-Man Out of Breath.wav
+    R15-46-Man Choking.wav
+    R15-56-Man Groaning in Sleep.wav
+    R21-08-Man Moans.wav
+    R21-14-Man Grunts and Struggles.wav
+    R21-33-Man Sobs.wav
+  From Red Library: Voices Men 2, https://archive.org/details/Red_Library_Voices_Men_2
+    R26-08-Man Grunts and Strains.wav
+  From SSE Library: VOICES, https://archive.org/details/SSE_Library_VOICES
+    VOXMale_Wheezing of dying man who's been shot_CS_USC.wav
 
 Bullets passing, glancing off, hitting water and steel
   From SSE Library: GUNS, https://archive.org/details/SSE_Library_GUNS
