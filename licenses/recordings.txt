@@ -52,12 +52,12 @@ Explosions
     https://archive.org/details/Red_Library_Guns_Artillery
 
 Bullets passing, glancing off, hitting water and steel
-  Real Bullet Flyby Sound, by qubodup
-    https://freesound.org/people/qubodup/sounds/855248/
-  S20-33 Very sharp small rifle fire.wav, by craigsmith
-    https://freesound.org/people/craigsmith/sounds/675672/
-  Bullet Fly Bys, by haydensayshi123
-    https://freesound.org/people/haydensayshi123/sounds/138680/
+  From SSE Library: GUNS, https://archive.org/details/SSE_Library_GUNS
+    GUNRif_Browning automatic rifle at the receiving_CS_USC.wav
+    GUNRif_Rifle fire at the receiving end_CS_USC.wav
+    GUNAuto_On the receiving end of a 50 cal Browning_CS_USC.wav
+  From SSE Library: WEAPONS, https://archive.org/details/SSE_Library_WEAPONS
+    WEAPArro_Five arrows whoosh by_CS_USC.wav
   From SSE Library: BULLETS, https://archive.org/details/SSE_Library_BULLETS
     BLLTRico_Rifle ricochets_CS_USC.wav
     BLLTImpt_Bullets hitting water_CS_USC.wav
