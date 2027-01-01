@@ -1,5 +1,5 @@
-The soldiers and the surfaces of guns, tanks, planks and cloth in this game are
-built from works that their makers have given to the public domain under CC0 1.0
+The soldiers, the ground, the grass, the walls and the surfaces of guns, tanks,
+planks and cloth in this game are built from works that their makers have given to the public domain under CC0 1.0
 (https://creativecommons.org/publicdomain/zero/1.0/). No credit is required; it is
 given here with thanks.
 
@@ -15,5 +15,12 @@ Changed: reshaped, cut, simplified, repainted and baked into new sheets.
 Poly Haven (https://polyhaven.com), CC0.
 Used: blue_metal_plate, brown_leather, caban, fine_grained_wood,
 green_metal_rust, hessian_380, metal_plate_02, poly_wool_herringbone,
-rough_linen, rough_wood, rust_coarse_01, rusty_metal_04, rusty_metal_sheet.
-Changed: cropped, levelled and packed into new sheets.
+rough_linen, rough_wood, rust_coarse_01, rusty_metal_04, rusty_metal_sheet;
+ground: sparse_grass, brown_mud_02, brown_mud_03, brown_mud_dry;
+walls, roofs and bark: castle_brick_02_red, worn_plaster_wall,
+medieval_blocks_05, red_slate_roof_tiles_01, rubble, bark_willow_02;
+grass (models): grass_medium_01, grass_medium_02.
+Made by Amal Kumar, Charlotte Baglioni, Dimitrios Savva, Rico Cilliers, Rob
+Tuytel and the other artists of Poly Haven.
+Changed: cropped, levelled and packed into new sheets; the grass was rendered
+into pictures of single tufts.

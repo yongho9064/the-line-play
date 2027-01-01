@@ -1,9 +1,10 @@
 The sounds of guns, shells, boots, water, engines, fire and rain in this game
 are built from recordings that their makers have given to the public domain
 under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/) on
-freesound.org. No credit is required; it is given here with thanks. Those by
+freesound.org and archive.org. No credit is required; it is given here with thanks. Those by
 craigsmith are copies of Hollywood sound effects of the 1930s to 1960s that
-USC Cinema had transferred to tape and craigsmith has digitised.
+USC Cinema had transferred to tape and craigsmith has digitised; those from
+archive.org are of the same collections.
 
 Changed: cut, pitched, filtered, layered and packed into shots.webm,
 ground.webm and distance.webm (tools/sounds).
@@ -45,6 +46,22 @@ Explosions
     https://freesound.org/people/Nox_Sound/sounds/550342/
   S20-12 Distant cannon fire.wav, by craigsmith
     https://freesound.org/people/craigsmith/sounds/675613/
+  R29-59-Three Large Explosions or Shells.wav (Red Library: Explosions)
+    https://archive.org/details/Red_Library_Explosions
+  R30-04-Large Guns Fire Shells Explode.wav (Red Library: Guns Artillery)
+    https://archive.org/details/Red_Library_Guns_Artillery
+
+Bullets passing, glancing off, hitting water and steel
+  Real Bullet Flyby Sound, by qubodup
+    https://freesound.org/people/qubodup/sounds/855248/
+  S20-33 Very sharp small rifle fire.wav, by craigsmith
+    https://freesound.org/people/craigsmith/sounds/675672/
+  Bullet Fly Bys, by haydensayshi123
+    https://freesound.org/people/haydensayshi123/sounds/138680/
+  From SSE Library: BULLETS, https://archive.org/details/SSE_Library_BULLETS
+    BLLTRico_Rifle ricochets_CS_USC.wav
+    BLLTImpt_Bullets hitting water_CS_USC.wav
+    BLLTImpt_Shooting gallery; hitting metal targets_CS_USC.wav
 
 Shells in flight
   R30-12-Large Gun Shells Fly By and Explode.wav, by craigsmith
@@ -72,9 +89,7 @@ Boots, water, earth, bolts
   Footsteps_Mountain_Boots_Mud_Mono.wav, by Nox_Sound
     https://freesound.org/people/Nox_Sound/sounds/548384/
 
-Engines, fire, rain, passing bullets
-  Bullet Fly Bys, by haydensayshi123
-    https://freesound.org/people/haydensayshi123/sounds/138680/
+Engines, fire, rain
   Flames 1, by shastrocks
     https://freesound.org/people/shastrocks/sounds/182120/
   Driving Tank Engine.flac, by qubodup
